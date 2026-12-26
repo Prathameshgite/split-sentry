@@ -1,0 +1,6 @@
+split,text,label
+train,Track my parcel,shipping
+train,Cancel order,orders
+test,TRACK   my parcel,orders
+test,Cancel order,orders
+test,Change address,shipping
